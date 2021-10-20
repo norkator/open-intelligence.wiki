@@ -1,3 +1,5 @@
+This page is in progress, same as Docker features for Open-Intelligence. Those are currently going trough testing phase to make this tutorial valid.
+
 This page has step by step installation tutorial to get started with Docker based installation.
 
 ## 1. Install database
