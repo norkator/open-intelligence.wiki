@@ -12,7 +12,10 @@ Use any version control tool to clone this repository code. I recommend using an
 ## 4. Get models
 Follow this page instructions https://github.com/norkator/open-intelligence/wiki/Models
 
-## 5. Configure and run
+## 5. Configure
 1. Rename `docker-compose.yml_tpl` into `docker-compose.yml` and fill in your environment variables which pretty much are database configuration.
-2. Run `docker-compose up` in root of this project and let magic happen.
-3. Open `http://localhost:4300/` and you should see Open Intelligence front page. Hopefully.
+2. Rename `config.ini.tpl` to `config.ini` and fill in your details. Config.ini content settings are explained at Readme.
+
+## 6. Run
+1. Run `docker-compose up` in root of this project and let magic happen.
+2. Open `http://localhost:4300/` and you should see Open Intelligence front page. Hopefully.
