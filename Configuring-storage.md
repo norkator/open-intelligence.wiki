@@ -8,7 +8,12 @@ This article is written for Docker use case where whole application is running i
 ...
 
 ### Mount storage for `/output`
-...
+* Output is main folder for Open-Intelligence to put all image data. 
+* Recommended way is to have dedicated storage space somewhere which is possibly mirrored with RAID.
+
+Docker host machine mount setup
+1. `sudo mkdir /mnt/oi-output-mount`
+2. 
 
 
 
