@@ -13,7 +13,7 @@ This article is written for Docker use case where whole application is running i
 
 Docker host machine mount setup
 1. `sudo mkdir /mnt/oi-output-mount`
-2. 
+2. `sudo mount -t cifs //<storage-server-address>/output /mnt/oi-output-mount`
 
 
 
