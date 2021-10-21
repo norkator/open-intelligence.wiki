@@ -23,3 +23,6 @@ Follow this page instructions https://github.com/norkator/open-intelligence/wiki
 2. Open `http://localhost:3000/` and you should see Open Intelligence front page. Hopefully.
 
 Normally you would visit website trough api port `http://localhost:4300/` but in this case container runs front end in development mode.
+
+## 7. Configure storage
+This is big step so follow this article: https://github.com/norkator/open-intelligence/wiki/Configuring-storage
