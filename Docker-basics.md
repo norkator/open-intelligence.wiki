@@ -4,7 +4,7 @@ Basic commands and things needed with development or running Open-Intelligence.
 
 ### Run compose yml file
 ```shell script
-docker-compose up
+sudo docker-compose up
 ```
 Will build and start all defined containers in configuration.
 
@@ -28,3 +28,10 @@ sudo docker exec -it 260635d3e66a ls
 sudo docker-compose up -d
 ```
 * `-d` is daemon flag. 
+
+
+## Show container logs
+```shell script
+sudo docker logs ba2ce6a9a90d
+```
+`ba2ce6a9a90d` = container id, get your id with `sudo docker ps`
