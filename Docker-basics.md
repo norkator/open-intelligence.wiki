@@ -12,7 +12,7 @@ Will build and start all defined containers in configuration.
 
 
 ### Run command in container from host
-```
+```shell script
 sudo docker exec -it 260635d3e66a ls
 ```
 * `ls` = command to run
