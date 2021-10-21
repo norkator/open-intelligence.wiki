@@ -1,4 +1,4 @@
-This article goes trough fairly complicated process for configuring camera folders and mounting drives to gain access to `/output` folder where all your image data relies.
+This article goes trough fairly complicated process for configuring camera folders and mounting drives to gain access to `/output` folder where all your image data relies. Article expects that your storage is Windows machine with samba `cifs` share.
 
 This article is written for Docker use case where whole application is running in Docker host, as example Ubuntu Server 20.04.
 
