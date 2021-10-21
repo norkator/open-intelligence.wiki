@@ -20,4 +20,6 @@ Follow this page instructions https://github.com/norkator/open-intelligence/wiki
 
 ## 6. Run
 1. Run `docker-compose up` in root of this project and let magic happen.
-2. Open `http://localhost:4300/` and you should see Open Intelligence front page. Hopefully.
+2. Open `http://localhost:3000/` and you should see Open Intelligence front page. Hopefully.
+
+Normally you would visit website trough api port `http://localhost:4300/` but in this case container runs front end in development mode.
