@@ -11,6 +11,11 @@ If you don't already have, go to [https://docs.docker.com/get-docker/](https://d
 ## 3. Clone this repository code
 Use any version control tool to clone this repository code. I recommend using any git based tool so that you can checkout latest code and by recommend, I mean don't download it as "offline" zip file.
 
+Using git from shell:
+```shell script
+git clone https://github.com/norkator/open-intelligence.git
+```
+
 ## 4. Get models
 Follow this page instructions https://github.com/norkator/open-intelligence/wiki/Models
 
