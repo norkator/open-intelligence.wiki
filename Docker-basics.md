@@ -3,12 +3,16 @@ Basic commands and things needed with development or running Open-Intelligence.
 ... todo...
 
 ### Run compose yml file
-`docker-compose up`
+```shell script
+docker-compose up
+```
 Will build and start all defined containers in configuration.
 
 
 ### List running containers
-`sudo docker ps`
+```shell script
+sudo docker ps
+```
 
 
 ### Run command in container from host
@@ -20,5 +24,7 @@ sudo docker exec -it 260635d3e66a ls
 
 
 ### Run as daemon (service)
-`sudo docker-compose up -d`
+```shell script
+sudo docker-compose up -d
+```
 * `-d` is daemon flag. 
