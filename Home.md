@@ -5,7 +5,7 @@ This wiki tries to kick start your mission to get Open-Intelligence running quic
 (In progress)
 
 
-## Why Open-Intelligence is now developed towards container use?
+### Why Open-Intelligence is now developed towards container use?
 * Easier to set up and running.
 * Its more easy to keep up to date.
 * More scalable.
