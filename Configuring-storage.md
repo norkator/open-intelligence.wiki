@@ -39,4 +39,6 @@ Docker host machine mount setup
       - /mnt/oi-output-mount/:/usr/src/output/
 ```
 
-Getting `output` mount work with precessing python nodes is still in progress. Not so simple with Linux. 
+
+Getting `output` mount work with processing python nodes is still in progress. Not so simple with Linux.
+... Todo... coming...
