@@ -23,11 +23,14 @@ Follow this page instructions https://github.com/norkator/open-intelligence/wiki
 1. Rename `docker-compose.yml_tpl` into `docker-compose.yml` and fill in your environment variables which pretty much are database configuration.
 2. Rename `config.ini.tpl` to `config.ini` and fill in your details. Config.ini content settings are explained at Readme.
 
-## 6. Run
+## 6. Verify your timezone
+https://github.com/norkator/open-intelligence/wiki/Linux-notes#ensure-your-timezone-is-right
+
+## 7. Configure storage
+This is big step so follow this article: https://github.com/norkator/open-intelligence/wiki/Configuring-storage
+
+## 8. Run
 1. Run `docker-compose up` in root of this project and let magic happen.
 2. Open `http://localhost:3000/` and you should see Open Intelligence front page. Hopefully.
 
 Normally you would visit website trough api port `http://localhost:4300/` but in this case container runs front end in development mode.
-
-## 7. Configure storage
-This is big step so follow this article: https://github.com/norkator/open-intelligence/wiki/Configuring-storage
