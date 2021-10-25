@@ -1,6 +1,5 @@
-This page is in progress, same as Docker features for Open-Intelligence. Those are currently going trough testing phase to make this tutorial valid.
+This page has step by step installation tutorial to get started with Docker based installation. Docker way of running Open-Intelligence is not going to limit you for only Docker, you can still run for example api, front-end, app.py, similarity processes with Docker and have separate GPU enabled machine for super resolution and insightface processes.
 
-This page has step by step installation tutorial to get started with Docker based installation.
 
 ## 1. Install database
 Download [PostgreSQL](https://www.postgresql.org/) and install it on any machine you want. Look over with search engine how to make it available on local network devices if you are installing it on different machine than what is running Docker images.
