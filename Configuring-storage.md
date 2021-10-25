@@ -40,5 +40,18 @@ Docker host machine mount setup
 ```
 
 
-Getting `output` mount work with processing python nodes is still in progress. Not so simple with Linux.
-... Todo... coming...
+Getting `output` mount work with processing python nodes is bit more complicated. This instruction is for Linux host.
+
+Edit your `config.ini` and make `output_folder` variable something like this:
+```ini
+[app]
+output_folder=/output/
+```
+
+then open docker-compose.yml and edit each of -py section volume configuration as follows:
+```yml
+    volumes:
+      - ./:/app
+      - /mnt/oi-output-mount:/output
+```
+This will map earlier added storage mount `/mnt/oi-output-mount` into now at `config.ini` configured `/output` folder. My case is more complicated because Windows machine hosts cifs mount which is mounted to Linux host running docker containers which then mount this mount. It's mountception.
