@@ -10,4 +10,8 @@ Now you have latest code.
 
 
 ## Rebuilding Docker images
-... todo ...
+At root of project directory run:
+```shell script
+sudo docker-compose build
+sudo docker-compose up
+```
