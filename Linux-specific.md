@@ -1,0 +1,37 @@
+Listing here some notes about linux specific use.
+
+### Ubuntu server - right timezone setting
+Make sure timezone setting is set right if you use linux without desktop like Ubuntu Server (I do).
+
+Check current:
+```shell script
+timedatectl
+```
+
+List available ones:
+```shell script
+timedatectl list-timezones
+```
+
+Take in use:
+```shell script
+sudo timedatectl set-timezone Europe/Helsinki
+```
+* `Europe/Helsinki` replace with your actual timezone.
+
+after this.. check current again to verify change.
+
+
+### Ubuntu desktop ftp server
+This lists steps to install ftp server for Ubuntu desktop to store images for processing.
+
+Install:
+```shell script
+sudo apt update
+sudo apt install vsftpd
+sudo systemctl status vsftpd
+```
+
+Confgure:
+```
+```
