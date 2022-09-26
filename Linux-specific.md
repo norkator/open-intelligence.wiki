@@ -1,4 +1,4 @@
-Listing here some notes about linux specific use.
+Listing here some notes about linux specific use. All of these are tested on Ubuntu desktop/server version 20.04.x
 
 ### Ubuntu server - right timezone setting
 Make sure timezone setting is set right if you use linux without desktop like Ubuntu Server (I do).
@@ -44,5 +44,6 @@ sudo systemctl status vsftpd
 ### Ubuntu desktop - Docker installation
 Install:
 ```shell script
+sudo snap refresh
 sudo snap install docker
 ```
